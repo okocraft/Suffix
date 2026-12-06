@@ -1,7 +1,8 @@
 package net.okocraft.suffix.core.api.command;
 
-import java.util.List;
 import net.okocraft.suffix.core.api.command.sender.CommandSender;
+
+import java.util.List;
 
 public interface TabCompleter {
 

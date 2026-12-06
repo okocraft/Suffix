@@ -5,6 +5,15 @@ import com.velocitypowered.api.command.CommandMeta;
 import com.velocitypowered.api.command.CommandSource;
 import com.velocitypowered.api.proxy.ConsoleCommandSource;
 import com.velocitypowered.api.proxy.ProxyServer;
+import net.kyori.adventure.text.Component;
+import net.okocraft.suffix.core.api.ServerInterface;
+import net.okocraft.suffix.core.api.command.Command;
+import net.okocraft.suffix.core.api.command.TabCompleter;
+import net.okocraft.suffix.core.api.command.sender.CommandSender;
+import net.okocraft.suffix.core.api.command.sender.ConsoleCommandSender;
+import net.okocraft.suffix.core.api.command.sender.Player;
+import net.okocraft.suffix.velocity.Main;
+
 import java.util.Collection;
 import java.util.HashMap;
 import java.util.List;
@@ -13,14 +22,6 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.UUID;
 import java.util.stream.Collectors;
-import net.kyori.adventure.text.Component;
-import net.okocraft.suffix.velocity.Main;
-import net.okocraft.suffix.core.api.ServerInterface;
-import net.okocraft.suffix.core.api.command.Command;
-import net.okocraft.suffix.core.api.command.TabCompleter;
-import net.okocraft.suffix.core.api.command.sender.CommandSender;
-import net.okocraft.suffix.core.api.command.sender.ConsoleCommandSender;
-import net.okocraft.suffix.core.api.command.sender.Player;
 
 public class VelocityServerInterface implements ServerInterface {
 

@@ -1,7 +1,8 @@
 package net.okocraft.suffix.core.api.command;
 
-import java.util.Objects;
 import net.okocraft.suffix.core.api.command.sender.CommandSender;
+
+import java.util.Objects;
 
 public abstract class Command {
     private final String name;
