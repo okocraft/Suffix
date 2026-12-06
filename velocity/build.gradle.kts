@@ -1,17 +1,16 @@
 plugins {
-    alias(libs.plugins.bundler)
+    alias(libs.plugins.velocityPlugin)
 }
 
-jcommon {
-    setupPaperRepository()
+repositories {
+    mavenCentral()
+}
+
+velocityPlugin {
+    velocity(libs.velocity)
+    jarName = "Suffix-Velocity-${project.version}"
 }
 
 dependencies {
-    compileOnly(libs.velocity)
     implementation(projects.suffixCore)
-}
-
-bundler {
-    copyToRootBuildDirectory("Suffix-Velocity-${project.version}")
-    replacePluginVersionForVelocity(project.version)
 }

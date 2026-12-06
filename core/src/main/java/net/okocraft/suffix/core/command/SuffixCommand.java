@@ -14,8 +14,8 @@ import net.okocraft.suffix.core.api.command.TabCompleter;
 import net.okocraft.suffix.core.api.command.sender.CommandSender;
 import net.okocraft.suffix.core.api.command.sender.ConsoleCommandSender;
 import net.okocraft.suffix.core.api.command.sender.Player;
-import net.okocraft.suffix.core.message.Messages;
 import net.okocraft.suffix.core.message.MessageMap;
+import net.okocraft.suffix.core.message.Messages;
 
 import java.util.Collections;
 import java.util.List;

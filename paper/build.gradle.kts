@@ -1,17 +1,16 @@
 plugins {
-    alias(libs.plugins.bundler)
+    alias(libs.plugins.paperPlugin)
 }
 
-jcommon {
-    setupPaperRepository()
+repositories {
+    mavenCentral()
+}
+
+paperPlugin {
+    paper(libs.paper)
+    jarName = "Suffix-Paper-${project.version}"
 }
 
 dependencies {
-    compileOnly(libs.paper)
     implementation(projects.suffixCore)
-}
-
-bundler {
-    copyToRootBuildDirectory("Suffix-Paper-${project.version}")
-    replacePluginVersionForBukkit(project.version)
 }

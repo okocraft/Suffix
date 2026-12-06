@@ -1,19 +1,6 @@
 plugins {
-    alias(libs.plugins.jcommon)
-}
-
-jcommon {
-    javaVersion = JavaVersion.VERSION_25
-
-    repositories {
-        mavenCentral()
-    }
-
-    commonDependencies {
-        compileOnlyApi(libs.adventure)
-        compileOnlyApi(libs.adventure.text.minimessage)
-        compileOnlyApi(libs.adventure.text.serializer.legacy)
-        compileOnlyApi(libs.adventure.text.serializer.plain)
-        compileOnlyApi(libs.luckperms)
-    }
+    // Applied in the modules: loaded here once, so that the modules share the plugin classes (and Spotless' build service)
+    alias(libs.plugins.jcommon) apply false
+    alias(libs.plugins.paperPlugin) apply false
+    alias(libs.plugins.velocityPlugin) apply false
 }
